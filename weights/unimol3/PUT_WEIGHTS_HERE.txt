@@ -1,0 +1,4 @@
+Uni-Mol3 weights (about 2.9 GB) are not included. Expected files:
+  weights/unimol3/tokenizer/checkpoint.pt
+  weights/unimol3/molecule/checkpoint.pt
+  weights/unimol3/vocab.pt

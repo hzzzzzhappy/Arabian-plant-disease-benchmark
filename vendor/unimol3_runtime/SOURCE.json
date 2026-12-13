@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/LirongWu/Uni-Mol3",
+  "commit": "6afe86d9632b10729640a5bc82357c8e594f288b",
+  "files": {
+    "models/layers.py": {
+      "original_sha256": "a1f3e09eb85fc405320450643870dc67f2aee3828834ca5e8cbb4f1f63f5a594",
+      "bundled_sha256": "a1f3e09eb85fc405320450643870dc67f2aee3828834ca5e8cbb4f1f63f5a594",
+      "change": "none"
+    },
+    "models/transformer.py": {
+      "original_sha256": "1dfe49ec700ed2ea2c2a73716ab550c4f6e50c8b819c5f5caba61768c93de874",
+      "bundled_sha256": "1dfe49ec700ed2ea2c2a73716ab550c4f6e50c8b819c5f5caba61768c93de874",
+      "change": "none"
+    },
+    "models/unimol3_tokenizer.py": {
+      "original_sha256": "7dfd16dc10e0c4d26bbde900927cabf724821d07e42bdcf862c963018473ca7d",
+      "bundled_sha256": "7dfd16dc10e0c4d26bbde900927cabf724821d07e42bdcf862c963018473ca7d",
+      "change": "none"
+    },
+    "data/molecule_dataset.py": {
+      "original_sha256": "491a563eb52fa2d83671ce22fcd0387893f958da88a1ec16f139476a3d6b8f54",
+      "bundled_sha256": "491a563eb52fa2d83671ce22fcd0387893f958da88a1ec16f139476a3d6b8f54",
+      "change": "none"
+    },
+    "data/unimol2_dataset.py": {
+      "original_sha256": "59f1e75025eaaf66e34c8861f400c5653a78dec89d2be539b5d77eeddab38502",
+      "bundled_sha256": "63d9ad1c7e2c9db138555a34246ea312a16f9ac1282cf2a6c9d05bd31e8c3f25",
+      "change": "relative import only"
+    },
+    "data/data_utils.py": {
+      "original_sha256": "57d1cee74aa7234111d5c35d63f1edd1c92d3b2623a6073ea54244f8b40149b2",
+      "bundled_sha256": "57d1cee74aa7234111d5c35d63f1edd1c92d3b2623a6073ea54244f8b40149b2",
+      "change": "none"
+    }
+  }
+}

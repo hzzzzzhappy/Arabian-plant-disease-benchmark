@@ -1,0 +1,6 @@
+weights/unimol3/*.pt
+data/features/
+results_v44/
+*.log
+slurm-*.out
+__pycache__/
